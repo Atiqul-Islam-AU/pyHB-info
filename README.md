@@ -99,7 +99,7 @@ If you use pyHB in research, teaching, consultancy, or other scholarly work, ple
 
 ### Software
 
-Islam, M. A. (2026). pyHB: A Python software package for estimating Herschel-Bulkley model parameters for modelling non-Newtonian fluids. Version 0.1.0.
+Islam, M. A. (2026). pyHB: A Python software package for estimating Herschel-Bulkley model parameters for modelling non-Newtonian fluids. Hydrology and Water Resources Symposium 2026, Adelaide, Australia.
 
 ### Methodological References
 
