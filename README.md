@@ -17,10 +17,6 @@ pyHB is a Python package for estimating rheological model parameters from shear 
 
 ### Local Installation
 
-Install pyHB from the project root directory:
-
-pip install -e .
-
 Installation from GitHub
 
 Available to authorised users with access to the repository:
