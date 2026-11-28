@@ -40,9 +40,11 @@ from pyhb import *
 results = initial_yield_stress(data_shear_rate, data_shear_stress)
 
 tau_y0 = results["Initial value of yield stress"]
+
 tau_min = results["Minimum value of shear stress"]
 
 print(tau_y0)
+
 print(tau_min)
 
 ## Modules
