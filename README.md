@@ -89,7 +89,7 @@ For example:
 
 help(r2_score)
 
-## Scientific Background
+## Background
 
 The package provides a unified Python implementation of established Herschel-Bulkley parameter estimation methodologies for rheological analysis of non-Newtonian fluids.
 
